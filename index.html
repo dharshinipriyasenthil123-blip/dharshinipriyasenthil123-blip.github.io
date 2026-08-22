@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S. Priyadharshini — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #FAFAF7;
+    --bg-alt: #F0F1EA;
+    --ink: #26302A;
+    --ink-soft: #5B655E;
+    --forest: #2F4A3C;
+    --sage: #7C9885;
+    --line: #DDE1D8;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Lora', serif;
+    color: var(--forest);
+    font-weight: 600;
+  }
+
+  a { color: var(--forest); }
+
+  :focus-visible {
+    outline: 2px solid var(--forest);
+    outline-offset: 3px;
+  }
+
+  .wrap {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 0 28px;
+  }
+
+  /* Header / Hero */
+  header {
+    padding: 96px 0 72px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .eyebrow {
+    font-size: 13px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--sage);
+    font-weight: 600;
+    margin-bottom: 18px;
+  }
+
+  header h1 {
+    font-size: clamp(34px, 6vw, 52px);
+    line-height: 1.15;
+    margin-bottom: 16px;
+  }
+
+  header p.tagline {
+    font-size: 18px;
+    color: var(--ink-soft);
+    max-width: 46ch;
+  }
+
+  /* Sections */
+  section {
+    padding: 56px 0;
+    border-bottom: 1px solid var(--line);
+    opacity: 0;
+    transform: translateY(14px);
+    animation: rise 0.6s ease forwards;
+  }
+
+  section:nth-of-type(1) { animation-delay: 0.05s; }
+  section:nth-of-type(2) { animation-delay: 0.15s; }
+  section:nth-of-type(3) { animation-delay: 0.25s; }
+
+  @keyframes rise {
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    section { animation: none; opacity: 1; transform: none; }
+    html { scroll-behavior: auto; }
+  }
+
+  section h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+  }
+
+  .about-text {
+    font-size: 17px;
+    color: var(--ink);
+    max-width: 60ch;
+  }
+
+  /* Skills */
+  .skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style: none;
+  }
+
+  .skills-list li {
+    background: var(--bg-alt);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 9px 18px;
+    font-size: 15px;
+    color: var(--forest);
+    font-weight: 500;
+  }
+
+  /* Certificates */
+  .cert-list {
+    list-style: none;
+  }
+
+  .cert-list li {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    padding: 14px 0;
+    border-bottom: 1px dashed var(--line);
+    font-size: 16px;
+  }
+
+  .cert-list li:last-child { border-bottom: none; }
+
+  .cert-list .mark {
+    color: var(--sage);
+    font-size: 14px;
+    flex-shrink: 0;
+  }
+
+  .cert-list .placeholder {
+    color: var(--ink-soft);
+    font-style: italic;
+  }
+
+  /* Footer */
+  footer {
+    padding: 40px 0 60px;
+    text-align: center;
+    color: var(--ink-soft);
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+
+  <header class="wrap">
+    <div class="eyebrow">Portfolio</div>
+    <h1>S. Priyadharshini</h1>
+    <p class="tagline">Computer Science student, building toward a career in tech — one skill at a time.</p>
+  </header>
+
+  <section class="wrap" id="about">
+    <h2>About Me</h2>
+    <p class="about-text">
+      Computer Science student building practical skills in Python, cloud computing, and design tools like Canva.
+      Preparing for the SSC CHSL exam while growing as a developer, one project at a time.
+    </p>
+  </section>
+
+  <section class="wrap" id="skills">
+    <h2>Skills</h2>
+    <ul class="skills-list">
+      <li>Python</li>
+      <li>Cloud Computing</li>
+      <li>Canva (Design)</li>
+    </ul>
+  </section>
+
+  <section class="wrap" id="certificates">
+    <h2>NPTEL Certificates</h2>
+    <ul class="cert-list">
+      <li><span class="mark">—</span><span class="placeholder">Add your NPTEL certificate name here</span></li>
+      <li><span class="mark">—</span><span class="placeholder">Add your NPTEL certificate name here</span></li>
+    </ul>
+  </section>
+
+  <footer class="wrap">
+    S. Priyadharshini &middot; Built with care
+  </footer>
+
+</body>
+</html>
