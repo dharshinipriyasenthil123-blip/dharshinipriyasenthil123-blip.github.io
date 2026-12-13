@@ -1,211 +1,80 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="S. Priyadharshini — Computer Science student portfolio featuring skills in Python, Cloud Computing, and Canva, along with NPTEL certificates and project notes.">
-<title>S. Priyadharshini — Portfolio</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S. Priyadharshini | Computer Science Student</title>
+<meta name="description" content="Portfolio of S. Priyadharshini, a Computer Science student learning Python, AI/ML, Data Science and cloud computing.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --bg: #FAFAF7;
-    --bg-alt: #F0F1EA;
-    --ink: #26302A;
-    --ink-soft: #5B655E;
-    --forest: #2F4A3C;
-    --sage: #7C9885;
-    --line: #DDE1D8;
-  }
-
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-
-  html { scroll-behavior: smooth; }
-
-  body {
-    background: var(--bg);
-    color: var(--ink);
-    font-family: 'Inter', sans-serif;
-    line-height: 1.6;
-  }
-
-  h1, h2, h3 {
-    font-family: 'Lora', serif;
-    color: var(--forest);
-    font-weight: 600;
-  }
-
-  a { color: var(--forest); }
-
-  :focus-visible {
-    outline: 2px solid var(--forest);
-    outline-offset: 3px;
-  }
-
-  .wrap {
-    max-width: 780px;
-    margin: 0 auto;
-    padding: 0 28px;
-  }
-
-  /* Header / Hero */
-  header {
-    padding: 96px 0 72px;
-    border-bottom: 1px solid var(--line);
-  }
-
-  .eyebrow {
-    font-size: 13px;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--sage);
-    font-weight: 600;
-    margin-bottom: 18px;
-  }
-
-  header h1 {
-    font-size: clamp(34px, 6vw, 52px);
-    line-height: 1.15;
-    margin-bottom: 16px;
-  }
-
-  header p.tagline {
-    font-size: 18px;
-    color: var(--ink-soft);
-    max-width: 46ch;
-  }
-
-  /* Sections */
-  section {
-    padding: 56px 0;
-    border-bottom: 1px solid var(--line);
-    opacity: 0;
-    transform: translateY(14px);
-    animation: rise 0.6s ease forwards;
-  }
-
-  section:nth-of-type(1) { animation-delay: 0.05s; }
-  section:nth-of-type(2) { animation-delay: 0.15s; }
-  section:nth-of-type(3) { animation-delay: 0.25s; }
-
-  @keyframes rise {
-    to { opacity: 1; transform: translateY(0); }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    section { animation: none; opacity: 1; transform: none; }
-    html { scroll-behavior: auto; }
-  }
-
-  section h2 {
-    font-size: 26px;
-    margin-bottom: 20px;
-  }
-
-  .about-text {
-    font-size: 17px;
-    color: var(--ink);
-    max-width: 60ch;
-  }
-
-  /* Skills */
-  .skills-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    list-style: none;
-  }
-
-  .skills-list li {
-    background: var(--bg-alt);
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    padding: 9px 18px;
-    font-size: 15px;
-    color: var(--forest);
-    font-weight: 500;
-  }
-
-  /* Certificates */
-  .cert-list {
-    list-style: none;
-  }
-
-  .cert-list li {
-    display: flex;
-    align-items: baseline;
-    gap: 14px;
-    padding: 14px 0;
-    border-bottom: 1px dashed var(--line);
-    font-size: 16px;
-  }
-
-  .cert-list li:last-child { border-bottom: none; }
-
-  .cert-list .mark {
-    color: var(--sage);
-    font-size: 14px;
-    flex-shrink: 0;
-  }
-
-  .cert-list .placeholder {
-    color: var(--ink-soft);
-    font-style: italic;
-  }
-
-  /* Footer */
-  footer {
-    padding: 40px 0 60px;
-    text-align: center;
-    color: var(--ink-soft);
-    font-size: 14px;
-  }
+:root{
+  --bg:#eef2f0; --ink:#16211d; --muted:#51615b; --line:#c5d2cc; --accent:#2b6b5a; --accent-ink:#ffffff;
+  --head:"Fraunces",Georgia,serif; --body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#121a17; --ink:#e6eeea; --muted:#9db0a8; --line:#2a3833; --accent:#7fc7b0; --accent-ink:#0f1815;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.7 var(--body)}
+main{max-width:44rem;margin:0 auto;padding:4rem 1.4rem 3rem}
+h1{font:700 clamp(2.6rem,9vw,4.4rem)/1.02 var(--head);letter-spacing:-.02em;margin:0 0 1rem}
+h2{font:500 1.5rem/1.2 var(--head);margin:0 0 1rem}
+p{margin:0 0 1rem;max-width:38rem}
+.lead{font-size:1.2rem;color:var(--muted)}
+section{padding:2.2rem 0;border-top:1px solid var(--line)}
+.links{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+.btn{display:inline-block;padding:.6rem 1.1rem;border:1.5px solid var(--accent);border-radius:.4rem;color:var(--accent);text-decoration:none;font-weight:500}
+.btn.main{background:var(--accent);color:var(--accent-ink)}
+.btn:hover{opacity:.85}
+a{color:var(--accent)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+dl{margin:0;display:grid;grid-template-columns:8.5rem 1fr;gap:.6rem 1rem}
+dt{color:var(--muted)}
+dd{margin:0}
+footer{max-width:44rem;margin:0 auto;padding:0 1.4rem 3rem;color:var(--muted);font-size:.9rem}
+@media (max-width:30rem){dl{grid-template-columns:1fr;gap:.1rem}dd{margin-bottom:.8rem}}
 </style>
 </head>
 <body>
-
-  <header class="wrap">
-    <div class="eyebrow">Portfolio</div>
+<main>
+  <header>
     <h1>S. Priyadharshini</h1>
-    <p class="tagline">Computer Science student, building toward a career in tech — one skill at a time.</p>
+    <p class="lead">Computer Science student building skills in Python, AI/ML, Data Science and cloud computing.</p>
+    <div class="links">
+      <a class="btn main" href="https://www.linkedin.com/in/priyadharshini-s-61b735430">LinkedIn</a>
+      <a class="btn" href="https://github.com/dharshinipriyasenthil123-blip">GitHub</a>
+    </div>
   </header>
 
-  <section class="wrap" id="about">
-    <h2>About Me</h2>
-    <p class="about-text">
-      Computer Science student building practical skills in Python, cloud computing, and design tools like Canva.
-      Preparing for the SSC CHSL exam while growing as a developer, one project at a time.
-    </p>
+  <section id="about">
+    <h2>About</h2>
+    <p>I study Computer Science at Nehru Memorial College, Bharathidasan University, Tiruchirappalli. I enjoy turning what I learn into small projects and notes that I can share.</p>
+    <p>I am looking for an internship where I can apply Python and web skills and grow towards AI/ML and Data Science.</p>
   </section>
 
-  <section class="wrap" id="skills">
+  <section id="skills">
     <h2>Skills</h2>
-    <ul class="skills-list">
-      <li>Python</li>
-      <li>Cloud Computing</li>
-      <li>Canva (Design)</li>
-    </ul>
+    <dl>
+      <dt>Using now</dt>
+      <dd>Python, HTML, Canva</dd>
+      <dt>Learning</dt>
+      <dd>AI/ML, Data Science, cloud computing</dd>
+    </dl>
   </section>
 
-  <section class="wrap" id="resources">
-    <h2>Notes &amp; Resources</h2>
-    <ul class="cert-list">
-      <li><span class="mark">📄</span><a href="Big_Data_Types_Notes.pdf" target="_blank">Big Data Types — Notes (PDF)</a></li>
-    </ul>
+  <section id="education">
+    <h2>Education</h2>
+    <p>Computer Science, Nehru Memorial College (Bharathidasan University), Tiruchirappalli</p>
   </section>
 
-  <section class="wrap" id="certificates">
-    <h2>NPTEL Certificates</h2>
-    <ul class="cert-list">
-      <li><span class="mark">—</span><span class="placeholder">Add your NPTEL certificate name here</span></li>
-      <li><span class="mark">—</span><span class="placeholder">Add your NPTEL certificate name here</span></li>
-    </ul>
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>The best way to reach me is on <a href="https://www.linkedin.com/in/priyadharshini-s-61b735430">LinkedIn</a>.</p>
   </section>
-
-  <footer class="wrap">
-    S. Priyadharshini &middot; Built with care
-  </footer>
-
+</main>
+<footer>&copy; 2026 S. Priyadharshini</footer>
 </body>
 </html>
